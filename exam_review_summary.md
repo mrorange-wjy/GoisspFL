@@ -1,21 +1,15 @@
-# 复试题整理汇总（中国地质大学 + 合肥工业大学）
+# 复试题整理汇总
 
 ## 说明
 
 - 这份文档把前面整理过的材料统一汇总成一份 Markdown 复习稿。
-- 按 **学校 / 科目 / 年份** 分类，方便直接背诵或二次打印。
+- 按 **科目 / 题型 / 年份** 分类，方便直接背诵或二次打印。
 - 机试可直接上机默写的模板，见同目录文件：`machine_test_code_templates.md`
 - 个别扫描版 PDF 的题目存在 OCR 不完整情况，文中已做标注。
 
 ---
 
-# 一、中国地质大学（武汉）复试题整理
-
-来源包括：
-
-- 截图中的面试题与笔记
-- `24年地大笔试和机试.pdf`
-- `2018年地大武汉复试操作系统笔试题.pdf`（扫描版 OCR）
+# 一、基础理论与综合面试整理
 
 ---
 
@@ -230,7 +224,7 @@ MMU（内存管理单元）主要负责：
 - 一个表中的外键引用另一个表的主键
 - 查询时再通过连接操作把两个表关联起来
 
-### 4.2 数据库中两个表是通过什么建立联系？（截图原答案核对）
+### 4.2 数据库中两个表是通过什么建立联系？（补充说明）
 
 - 原答案“外键”方向正确
 - 更严谨说法应为：**主键 + 外键**
@@ -412,7 +406,7 @@ These projects helped me improve my programming skills and problem-solving abili
 
 ---
 
-## 11. 中国地质大学 2024 机试补充
+## 11. 机试补充
 
 ### 11.1 无符号 32 位循环左移 / 右移
 
@@ -433,12 +427,7 @@ These projects helped me improve my programming skills and problem-solving abili
 
 ---
 
-# 二、合肥工业大学复试题整理
-
-来源包括：
-
-- 2024 年《计算机科学与技术专业综合》复试笔试回忆试题
-- 2024 / 2025 / 2023 / 2019 / 2018 年《综合机试》复试回忆试题
+# 二、数据库与机试整理
 
 ---
 
@@ -782,7 +771,7 @@ These projects helped me improve my programming skills and problem-solving abili
 
 ---
 
-## 8. 合工大机试按题型归类
+## 8. 机试按题型归类
 
 ### 8.1 字符串 / 格式化
 
@@ -817,7 +806,7 @@ These projects helped me improve my programming skills and problem-solving abili
 
 ---
 
-## 9. 合工大高频考点速背
+## 9. 高频考点速背
 
 ### 数据库
 
